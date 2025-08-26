@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Pendaftaran Sepak Bola</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background-color: #ffe6f0; /* Pink muda */
+      }
+
+      /* Navigasi */
+      nav {
+        background-color: #ff69b4; /* Hot Pink */
+        padding: 15px 20px;
+        color: white;
+      }
+
+      nav h1 {
+        margin: 0;
+        font-size: 20px;
+      }
+
+      nav ul {
+        list-style: none;
+        margin: 10px 0 0 0;
+        padding: 0;
+        display: flex;
+        gap: 20px;
+      }
+
+      nav ul li {
+        display: inline;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+
+      /* Formulir */
+      h2 {
+        color: #d63384;
+        text-align: center;
+        margin-top: 30px;
+      }
+
+      form {
+        background-color: #fff0f5;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(214, 51, 132, 0.2);
+        max-width: 500px;
+        margin: 20px auto;
+      }
+
+      label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+        color: #a8326d;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 6px;
+        border: 1px solid #d48ca6;
+        background-color: #fff;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        background-color: #ff69b4;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      button:hover {
+        background-color: #ff4fa3;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #ff69b4;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 40px;
+      }
+
+      footer p {
+        margin: 0;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigasi -->
+    <nav>
+      <h1>Club Sepak Bola Muda</h1>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="Pendaftaran.html">Pendaftaran</a></li>
+        <li><a href="Jadwal.html">Jadwal Latihan</a></li>
+        <li><a href="Kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <!-- Formulir -->
+    <h2>Formulir Pendaftaran Pemain Sepak Bola</h2>
+
+    <form action="#" method="post">
+      <label for="nama">Nama Lengkap:</label>
+      <input type="text" id="nama" name="nama" required />
+
+      <label for="umur">Umur:</label>
+      <input type="number" id="umur" name="umur" min="5" required />
+
+      <label for="posisi">Posisi Bermain:</label>
+      <select id="posisi" name="posisi" required>
+        <option value="">-- Pilih Posisi --</option>
+        <option value="Penjaga Gawang">Penjaga Gawang</option>
+        <option value="Bek">Bek</option>
+        <option value="Gelandang">Gelandang</option>
+        <option value="Penyerang">Penyerang</option>
+      </select>
+
+      <label for="tinggi">Tinggi Badan (cm):</label>
+      <input type="number" id="tinggi" name="tinggi" required />
+
+      <label for="berat">Berat Badan (kg):</label>
+      <input type="number" id="berat" name="berat" required />
+
+      <label for="kontak">Nomor HP Orang Tua/Wali:</label>
+      <input type="tel" id="kontak" name="kontak" required />
+
+      <label for="alamat">Alamat Lengkap:</label>
+      <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+      <button type="submit">Daftar</button>
+    </form>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Club Sepak Bola Muda. Seluruh hak cipta dilindungi.</p>
+    </footer>
+  </body>
+</html>
